@@ -1,1 +1,1 @@
-Welcome to the fresco wiki!
+**Please see our website: http://frescolib.org for up-to-date documentation.**
